@@ -16,4 +16,10 @@ public class BuildingService
         var house = new House();
         city.AddBuilding(house);
     }
+
+    public void BuildSawmill(City city)
+    {
+        var sawmill = new Sawmill();
+        city.AddBuilding(sawmill);
+    }
 }
